@@ -30,6 +30,46 @@ Selama seluruh proses ini, Anda dapat membuat peristiwa dan middleware yang dipi
 
 Bagi pengembang yang ingin mempelajari pengembangan AI, Semantic Kernel SDK membuka pintu untuk membuat agen AI Anda sendiri. SDK dengan mulus mengintegrasikan model AI dan plugin khusus yang memungkinkan Anda menciptakan pengalaman pengguna yang unik dan berdampak.
 
+# Mengapa menggunakan kernel semantik
+
+Perkembangan pesat kemampuan kecerdasan buatan (AI) telah menyebabkan peningkatan permintaan untuk mengintegrasikan kemampuan ini ke dalam aplikasi. Menggunakan agen AI dapat menawarkan segudang manfaat.
+
+Untuk karyawan, mereka dapat:
+
+* Otomatiskan tugas berulang.
+* Berikan wawasan yang relevan.
+* Tingkatkan efisiensi dan produktivitas.
+* Dan banyak lagi!
+
+Untuk pelanggan, mereka dapat:
+
+* Merampingkan proses.
+* Tawarkan rekomendasi yang dipersonalisasi.
+* Menyediakan ketersediaan 24/7.
+* Dan banyak lagi!
+
+Namun, proses mengintegrasikan AI ke dalam aplikasi bisa menjadi rumit dan memakan waktu, mengharuskan pengembang untuk mempelajari API yang berbeda dan menavigasi seluk-beluk setiap layanan. Semantic Kernel SDK memecahkan masalah itu dengan menyediakan lapisan abstraksi, memungkinkan pengembang untuk fokus pada pembuatan fitur hebat sebagai gantinya. Solusi perusahaan dapat memperoleh manfaat dari penerapan Semantic Kernel SDK dengan cara berikut:
+
+* Integrasi yang Disederhanakan
+
+Semantic Kernel SDK menawarkan integrasi kemampuan AI yang disederhanakan ke dalam aplikasi yang ada, memberikan solusi yang kohesif untuk produk perusahaan.
+
+* Kurva Belajar yang Berkurang
+
+Secara langsung menggunakan API model bahasa besar (LLM) memerlukan mempelajari seluk-beluk setiap layanan. Semantic Kernel SDK menyediakan lapisan abstraksi, meminimalkan kurva pembelajaran bagi pengembang.
+
+* Keandalan yang Ditingkatkan
+
+Semantic Kernel SDK memungkinkan pengembang untuk menciptakan pengalaman AI yang efisien dan andal dibandingkan dengan potensi ketidakpastian perintah dan respons dari LLM yang digunakan secara langsung. SDK mendukung kemampuan untuk menyempurnakan perintah dan merencanakan tugas untuk menciptakan pengalaman pengguna yang terkontrol dan dapat diprediksi.
+
+Semantic Kernel SDK adalah alat yang berharga untuk mengadopsi AI ke dalam aplikasi Anda. Ini menyederhanakan tantangan menggunakan API langsung, mengurangi kurva pembelajaran, dan menggabungkan perkembangan AI terbaru. Ini menawarkan jalur yang efisien bagi pengembang untuk dengan cepat membuat solusi AI baru atau meningkatkan produk dan aplikasi yang ada.
+
+
+
+
+
+
+
 
 
 
