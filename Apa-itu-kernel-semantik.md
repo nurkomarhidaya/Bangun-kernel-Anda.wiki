@@ -1,1 +1,36 @@
-zcxzc
+# Apa itu kernel semantik ?
+
+Semantic Kernel adalah SDK open source yang memberdayakan pengembang untuk membangun agen kecerdasan buatan (AI) kustom mereka sendiri. Dengan menggabungkan model bahasa besar (LLM) dengan kode asli, pengembang dapat membuat agen AI yang memahami dan merespons perintah bahasa alami untuk menyelesaikan berbagai tugas.
+
+# Apa itu agen AI?
+
+Agen AI adalah program yang dapat mencapai tujuan yang telah ditentukan. Agen AI didukung oleh model bahasa besar (LLM) yang dilatih pada data dalam jumlah besar. Agen AI dapat memenuhi berbagai tugas dengan beberapa atau minimal campur tangan manusia. Agen AI dapat membantu Anda:
+
+* Tulis kode.
+* Tulis email.
+* Ringkas rapat-rapat.
+* Berikan rekomendasi.
+* Dan daftarnya terus berlanjut!
+
+# Apa itu Kernel Semantik?
+
+Kernel Semantik mengintegrasikan LLM seperti OpenAI, Azure OpenAI, dan Hugging Face dengan bahasa pemrograman konvensional seperti C#, Python, dan Java. Dengan menggunakan SDK, pengembang dapat membuat "plugin" untuk berinteraksi dengan LLM dan melakukan berbagai tugas. Semantic Kernel SDK bertindak sebagai jembatan antara kemampuan AI dan kode tradisional, yang membantu menyederhanakan proses pengembangan aplikasi bertenaga AI. Pengembang dapat dengan mudah memanfaatkan LLM dalam aplikasi mereka sendiri tanpa harus mempelajari seluk-beluk API model.
+
+Kernel adalah komponen sentral dari Kernel Semantik. Kernel bertindak sebagai wadah injeksi dependensi yang mengelola semua layanan dan plugin yang diperlukan untuk menjalankan aplikasi AI Anda. Ini memberi pengembang lokasi terpusat untuk mengonfigurasi dan memantau agen AI mereka. Misalnya, Anda memanggil prompt dari kernel. Kernel akan melakukan tindakan berikut:
+
+1. Pilih layanan AI terbaik untuk menjalankan prompt.
+2. Buat prompt menggunakan templat prompt yang disediakan.
+3. Kirim prompt ke layanan AI.
+4. Terima dan uraikan respons.
+5. Kembalikan respons dari LLM ke aplikasi Anda.
+
+Selama seluruh proses ini, Anda dapat membuat peristiwa dan middleware yang dipicu pada salah satu langkah ini. Ini berarti Anda dapat melakukan tindakan seperti pencatatan, memberikan pembaruan status kepada pengguna, dan menerapkan AI yang bertanggung jawab.
+
+![image](https://github.com/user-attachments/assets/849a7e3b-2aaf-450f-91e8-e3aa54709ded)
+
+Bagi pengembang yang ingin mempelajari pengembangan AI, Semantic Kernel SDK membuka pintu untuk membuat agen AI Anda sendiri. SDK dengan mulus mengintegrasikan model AI dan plugin khusus yang memungkinkan Anda menciptakan pengalaman pengguna yang unik dan berdampak.
+
+
+
+
+
