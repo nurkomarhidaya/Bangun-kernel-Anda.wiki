@@ -51,4 +51,6 @@ Console.WriteLine(result);
 ```
 Respons berasal dari model Azure OpenAI yang Anda teruskan ke kernel. Semantic Kernel SDK dapat terhubung ke model bahasa besar (LLM) dan menjalankan prompt. Perhatikan seberapa cepat Anda dapat menerima tanggapan dari LLM. Semantic Kernel SDK membuat pembuatan aplikasi pintar menjadi mudah dan efisien.
 
+![image](https://github.com/user-attachments/assets/19e88673-5f92-4b43-9b6f-86dcddde8b67)
+
 
